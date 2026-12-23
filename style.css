@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;background:#eef2f7;color:#172033}
+header{background:#14467a;color:#fff;padding:12px 16px}h1{margin:0;font-size:1.3rem}header p{margin:0;opacity:.8}
+main{max-width:760px;margin:auto;padding:12px;display:grid;gap:12px}
+.carta{background:#fff;border-radius:12px;padding:14px;min-width:0}h2{font-size:1.1rem;margin:0 0 8px}
+button,select,input,textarea{font:inherit;padding:6px 10px;border:1px solid #b8c4d6;border-radius:8px;background:#fff;color:inherit}
+button{cursor:pointer}textarea{width:100%}
+#zona{display:block;border:2px dashed #14467a;border-radius:10px;padding:18px;text-align:center;cursor:pointer}
+#zona small{display:block;color:#5b6778}#zona input{margin-top:8px;max-width:100%}
+details{margin-top:10px}
+fieldset{border:1px solid #b8c4d6;border-radius:10px;margin:8px 0;min-width:0}
+.proposta{display:flex;gap:8px;margin-bottom:10px}.proposta>div{flex:1;min-width:0}.proposta input:not([type]){width:100%}
+small{display:block;color:#5b6778}
+.barra{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-bottom:8px;flex-wrap:wrap}
+#mese{text-transform:capitalize;margin:0}
+#griglia{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+#griglia button{padding:6px 0;min-height:48px}#griglia i{display:block;height:1em;font-style:normal;color:#c2410c}
+#griglia .pieno{background:#fff4e5}#griglia .oggi{border:2px solid #14467a}#griglia .scelto{background:#cfe0f5}
+ul{list-style:none;padding:0}li{margin:6px 0;overflow-wrap:anywhere}#elenco button{width:100%;text-align:left}
+#documenti button{margin-left:6px;padding:2px 8px}
+dialog{border:0;border-radius:12px;width:min(420px,92vw)}dialog label{display:block;margin-bottom:8px}dialog label input{display:block;width:100%}
+#contesto{color:#5b6778;font-size:.85rem}

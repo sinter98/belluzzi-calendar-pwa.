@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14467a">
+<title>Calendario Circolari</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/192.png">
+<link rel="apple-touch-icon" href="icons/192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Calendario Circolari</h1><p>Istituto Belluzzi da Vinci</p></header>
+<main>
+  <section class="carta">
+    <h2>Carica documenti</h2>
+    <label id="zona">Trascina qui le circolari o tocca per scegliere<small>PDF, Word (.docx), PNG, JPG, TXT</small>
+      <input id="file" type="file" multiple accept=".pdf,.docx,.png,.jpg,.jpeg,.webp,.txt">
+    </label>
+    <details><summary>Incolla il testo di una mail</summary>
+      <textarea id="mail" rows="6" placeholder="Oggetto: ..."></textarea>
+      <button id="analizza-mail">Analizza testo</button>
+    </details>
+    <p id="stato" role="status"></p>
+    <div id="revisione"></div>
+  </section>
+
+  <section class="carta">
+    <div class="barra">
+      <button id="prec" aria-label="Mese precedente">‹</button>
+      <h2 id="mese"></h2>
+      <button id="succ" aria-label="Mese successivo">›</button>
+    </div>
+    <div class="barra">
+      <select id="filtro" aria-label="Filtra per destinatari">
+        <option value="">Tutti</option><option>docenti</option><option>studenti</option><option>genitori</option><option>ATA</option>
+      </select>
+      <button id="nuovo">+ Evento</button>
+      <button id="esporta">Esporta .ics</button>
+    </div>
+    <div id="griglia"></div>
+    <ul id="elenco"></ul>
+  </section>
+
+  <section class="carta"><h2>Documenti caricati</h2><ul id="documenti"></ul></section>
+</main>
+
+<dialog id="dialogo">
+  <form method="dialog" id="modulo">
+    <label>Titolo<input name="titolo" required></label>
+    <label>Data<input name="data" type="date" required></label>
+    <label>Data fine (se più giorni)<input name="dataFine" type="date"></label>
+    <label>Ora inizio<input name="ora" type="time"></label>
+    <label>Ora fine<input name="oraFine" type="time"></label>
+    <label>Luogo<input name="luogo"></label>
+    <p id="contesto"></p>
+    <div class="barra"><button value="salva">Salva</button><button value="elimina" id="elimina" formnovalidate>Elimina</button><button value="annulla" formnovalidate>Annulla</button></div>
+  </form>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
